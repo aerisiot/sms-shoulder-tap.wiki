@@ -35,4 +35,4 @@ Below inventory is used:
 * One Laptop as Server Display (Aerport and Amazon IOT)
 * AWS IOT Account
 
-/home/vikram/Downloads/IMG_2777.JPG /home/vikram/Downloads/IMG_2778.JPG
+![](/home/vikram/Downloads/IMG_2777.JPG /home/vikram/Downloads/IMG_2778.JPG)
