@@ -19,12 +19,18 @@ For now, download the Client.tar.gz by clicking on the below link.
 3. Extract the client.tar.gz in /home/pi/piClient
 4. Install Gammu
 a. sudo apt-get install gammu-smsd 
-b. sudo leafpad /etc/gammu-smsdrc and add RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smds]. 
-5. Configure the Device to run a script at startup.
-Create /etc/init/myjob.conf
-vi /etc/init/myjob.conf
-with content as following
-description "my job"
-start on startup
-task
-exec /home/pi/piClient/client/start.sh
+b. sudo leafpad /etc/gammu-smsdrc and add 
+
+    **RunOnReceive = /home/pi/piClient/client/sms_reboot.sh** under [smds]. 
+
+5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **vi /etc/init/myjob.conf** with content as following:
+
+   **description "my job"**
+
+   **start on startup**
+
+   **task**
+
+   **exec /home/pi/piClient/client/start.sh**
+
+Setting Up the Server >>
