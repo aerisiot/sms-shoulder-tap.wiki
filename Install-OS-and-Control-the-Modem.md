@@ -29,7 +29,7 @@ Moreover, the current Solution approach will toggle between the Modem between Se
 
 **How to do Mode Switching:**
 
-Use the **lsusb ** command and if the Dongle is not detected in Serial mode then do following:
+Use the **lsusb** command and if the Dongle is not detected in Serial mode then do following:
 1. sudo apt-get upgrade
 2. sudo apt-get update
 3. sudo apt-get install libusb-1.0-0-dev
