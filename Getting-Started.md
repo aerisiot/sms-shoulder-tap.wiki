@@ -18,3 +18,5 @@ You can [order](http://neo.aeris.com/) a Aeris Neo SIM online. This low-cost SIM
 # AWS IOT Account
 
 You need to register for an [AWS IOT Account](https://aws.amazon.com/iot/?sc_channel=PS&sc_campaign=acquisition_IN&sc_publisher=google&sc_medium=iot_b&sc_content=iot_e&sc_detail=aws%20iot&sc_category=iot&sc_segment=154390601759&sc_matchtype=e&sc_country=IN&s_kwcid=AL!4422!3!154390601759!e!!g!!aws%20iot&ef_id=WHMRuQAAAYFrzo1L:20170319062621:s) for this project.
+
+[Install OS and Control Modem >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Install-OS,-Understand-and-Control-the-Modem)
