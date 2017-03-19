@@ -38,4 +38,4 @@ Below inventory is used:
 
 [[images/IMG_2778.JPG]][[images/IMG_2777.JPG]]
 
-[Getting Started](https://github.com/aerisiot/sms-shoulder-tap/wiki/Getting-Started)
+[Getting Started >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Getting-Started)
