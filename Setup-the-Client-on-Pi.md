@@ -29,7 +29,7 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
        
        RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smsd]. 
 
-5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **vi /etc/init/myjob.conf** with content as following:
+5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **sudo vi /etc/init/myjob.conf** with content as following:
 
    `description "my job"`
 
@@ -41,11 +41,12 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
 6. Create environment variables as shown below:
 
-   `sudo gedit /etc/environment`
+   `sudo leafpad /etc/environment`
 
    Add below entries:
 
    `AWS_HOST="XXX.amazonaws.com"`
+
    `PUBLISH_DURATION=10`
 
 [Setup the Server >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Server)
