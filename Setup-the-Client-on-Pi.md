@@ -33,6 +33,8 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
    a. `sudo apt-get install gammu-smsd` 
 
    b. `sudo leafpad /etc/gammu-smsdrc` and add 
+
+       port = /dev/ttyUSB0
        
        RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smsd]. 
 
