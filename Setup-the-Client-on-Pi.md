@@ -27,7 +27,7 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
    b. `sudo leafpad /etc/gammu-smsdrc` and add 
        
-       RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smds]. 
+       RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smsd]. 
 
 5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **vi /etc/init/myjob.conf** with content as following:
 
