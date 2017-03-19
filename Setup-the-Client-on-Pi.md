@@ -18,28 +18,30 @@ For now, download the Client.tar.gz by clicking on the below link.
 2. Create a directory called piClient under /home/pi
 3. Extract the client.tar.gz in /home/pi/piClient
 4. Install Gammu
-a. sudo apt-get install gammu-smsd 
-b. sudo leafpad /etc/gammu-smsdrc and add 
 
-    **RunOnReceive = /home/pi/piClient/client/sms_reboot.sh** under [smds]. 
+   a. `sudo apt-get install gammu-smsd` 
+
+   b. `sudo leafpad /etc/gammu-smsdrc` and add 
+       
+       RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smds]. 
 
 5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **vi /etc/init/myjob.conf** with content as following:
 
-   **description "my job"**
+   `description "my job"`
 
-   **start on startup**
+   `start on startup`
 
-   **task**
+   `task`
 
-   **exec /home/pi/piClient/client/start.sh**
+   `exec /home/pi/piClient/client/start.sh`
 
 6. Create environment variables as shown below:
 
-   sudo gedit /etc/environment
+   `sudo gedit /etc/environment`
 
    Add below entries:
 
-   AWS_HOST="XXX.amazonaws.com"
-   PUBLISH_DURATION=10
+   `AWS_HOST="XXX.amazonaws.com"`
+   `PUBLISH_DURATION=10`
 
 [Setup the Server >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Server)
