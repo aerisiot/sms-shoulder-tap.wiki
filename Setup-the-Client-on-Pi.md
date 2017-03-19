@@ -40,20 +40,6 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
 5. Configure the Device to run a script at startup. Edit your crontab (`crontab -e`) and create an entry like this:
      
-     `@reboot sudo /home/pi/piClient/client/start.sh`
-
-6. Create environment variables as shown below:
-
-   `sudo leafpad /etc/profile`
-
-   Add below entries at the bottom of the file and save:
-
-   `AWS_HOST="XXX.amazonaws.com"`
-
-   `PUBLISH_DURATION=10`
-
-    `export AWS_HOST`
-
-    `export PUBLISH_DURATION`
+     `@reboot /home/pi/piClient/client/start.sh`
 
 [Setup the Server >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Server)
