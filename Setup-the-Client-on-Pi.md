@@ -36,15 +36,9 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
        
        RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smsd]. 
 
-5. Configure the Device to run a script at startup. Create /etc/init/myjob.conf by doing **sudo vi /etc/init/myjob.conf** with content as following:
-
-   `description "my job"`
-
-   `start on startup`
-
-   `task`
-
-   `exec /home/pi/piClient/client/start.sh`
+5. Configure the Device to run a script at startup. Edit your crontab (`crontab -e`) and create an entry like this:
+     
+     `@reboot /home/pi/piClient/client/start.sh`
 
 6. Create environment variables as shown below:
 
