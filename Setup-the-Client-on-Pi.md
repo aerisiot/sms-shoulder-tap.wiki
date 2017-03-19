@@ -50,4 +50,8 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
    `PUBLISH_DURATION=10`
 
+    `export AWS_HOST`
+
+    `export PUBLISH_DURATION`
+
 [Setup the Server >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Server)
