@@ -33,4 +33,13 @@ b. sudo leafpad /etc/gammu-smsdrc and add
 
    **exec /home/pi/piClient/client/start.sh**
 
-Setting Up the Server >>
+6. Create environment variables as shown below:
+
+   sudo gedit /etc/environment
+
+   Add below entries:
+
+   AWS_HOST="XXX.amazonaws.com"
+   PUBLISH_DURATION=10
+
+[Setup the Server >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Server)
