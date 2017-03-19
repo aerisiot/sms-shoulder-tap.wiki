@@ -40,7 +40,7 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
 5. Configure the Device to run a script at startup. Edit your crontab (`crontab -e`) and create an entry like this:
      
-     `@reboot /home/pi/piClient/client/start.sh`
+     `@reboot sudo /home/pi/piClient/client/start.sh`
 
 6. Create environment variables as shown below:
 
