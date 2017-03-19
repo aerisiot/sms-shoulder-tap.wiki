@@ -44,3 +44,5 @@ Toggle the settings in /etc/usb_modeswitch.d/12d1:1f01 and then verify that the 
 [[images/image2017-3-14_21-33-0.png]]
 
 As can be seen in the above image the Device changed mode from Hilink (14dc) to Serial (1442). 
+
+[Setup the Client on Pi >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Setup-the-Client-on-Pi)
