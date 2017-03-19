@@ -42,3 +42,4 @@ Finally, install the SIM card into the modem after your SIM is successfully acti
 10. Once the Device comes Online, it will send the data to Server and it can be seen this screen.
 
 
+[Execute the Use Case >>](https://github.com/aerisiot/sms-shoulder-tap/wiki/Execute-the-Use-Case)
