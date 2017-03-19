@@ -14,7 +14,7 @@ Following Software has been used to develop the Client:
 
 **Instructions**
 1. The Java Client Source Code can be downloaded from Github (https://github.com/aerisiot/sms-shoulder-tap) and can then be extracted to a directory on the PI.
-For now, download the Client.tar.gz by clicking [here.](https://github.com/aerisiot/sms-shoulder-tap/raw/master/client-0.0.1-SNAPSHOT-bin.tar.gz). 
+For now, download the Client.tar.gz by clicking [here.](https://github.com/aerisiot/sms-shoulder-tap/raw/master/client-0.0.1-SNAPSHOT-bin.tar.gz) 
 2. Create a directory called piClient under /home/pi
 3. Extract the client.tar.gz in /home/pi/piClient
 4. Install Gammu
