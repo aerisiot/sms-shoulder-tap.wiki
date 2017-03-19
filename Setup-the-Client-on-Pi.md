@@ -1,0 +1,30 @@
+# Setting up the Client Code
+
+**Software BOM for the Client:**
+
+Following Software has been used to develop the Client:
+* jdk 8
+* slf4j and logback
+* commons-io
+* aws-iot-device-sdk-java
+* shell scripts
+* jackson
+* eclipse paho
+* Gammu to read SMS
+
+**Instructions**
+1. The Java Client Source Code can be downloaded from Github (https://github.com/aerisiot/sms-shoulder-tap) and can then be extracted to a directory on the PI.
+For now, download the Client.tar.gz by clicking on the below link. 
+2. Create a directory called piClient under /home/pi
+3. Extract the client.tar.gz in /home/pi/piClient
+4. Install Gammu
+a. sudo apt-get install gammu-smsd 
+b. sudo leafpad /etc/gammu-smsdrc and add RunOnReceive = /home/pi/piClient/client/sms_reboot.sh under [smds]. 
+5. Configure the Device to run a script at startup.
+Create /etc/init/myjob.conf
+vi /etc/init/myjob.conf
+with content as following
+description "my job"
+start on startup
+task
+exec /home/pi/piClient/client/start.sh
