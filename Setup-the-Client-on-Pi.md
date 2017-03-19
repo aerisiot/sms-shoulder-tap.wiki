@@ -21,6 +21,13 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 3. i. Extract the client.tar.gz in /home/pi/piClient
 
    ii. Rename **client-0.0.1-SNAPSHOT** directory to **client**
+
+   iii. Change the permissions on shell scripts in /home/pi/piClient/client
+
+        chmod 755 start.sh
+
+        chmod 755 sms_reboot.sh
+
 4. Install Gammu
 
    a. `sudo apt-get install gammu-smsd` 
