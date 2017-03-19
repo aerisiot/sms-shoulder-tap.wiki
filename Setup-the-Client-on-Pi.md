@@ -19,6 +19,7 @@ Please note that before executing below steps, remove the USB Dongle from Pi and
 For now, download the Client.tar.gz by clicking [here.](https://github.com/aerisiot/sms-shoulder-tap/raw/master/client-0.0.1-SNAPSHOT-bin.tar.gz) 
 2. Create a directory called piClient under /home/pi
 3. i. Extract the client.tar.gz in /home/pi/piClient
+
    ii. Rename **client-0.0.1-SNAPSHOT** directory to **client**
 4. Install Gammu
 
