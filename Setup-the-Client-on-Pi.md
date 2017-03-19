@@ -13,6 +13,8 @@ Following Software has been used to develop the Client:
 * Gammu to read SMS
 
 **Instructions**
+
+Please note that before executing below steps, remove the USB Dongle from Pi and connect Pi to your Wifi for faster execution.
 1. The Java Client Source Code can be downloaded from Github (https://github.com/aerisiot/sms-shoulder-tap) and can then be extracted to a directory on the PI.
 For now, download the Client.tar.gz by clicking [here.](https://github.com/aerisiot/sms-shoulder-tap/raw/master/client-0.0.1-SNAPSHOT-bin.tar.gz) 
 2. Create a directory called piClient under /home/pi
