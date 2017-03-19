@@ -29,7 +29,7 @@ Finally, install the SIM card into the modem after your SIM is successfully acti
 
 7. i. Replace the certificate and private key in /home/pi/piDay/client with the ones downloaded in above step 6.
 
-   ii.Update the value of environment variable AWS_HOST (sudo gedit /etc/environment) with the Endpoint value    from the below screen on AWS:
+   ii.Update the value of environment variable AWS_HOST (sudo leafpad /etc/environment) with the Endpoint value    from the below screen on AWS:
 
       [[images/awsEndpoint.png]]
 
