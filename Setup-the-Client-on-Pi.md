@@ -42,9 +42,9 @@ For now, download the Client.tar.gz by clicking [here.](https://github.com/aeris
 
 6. Create environment variables as shown below:
 
-   `sudo leafpad /etc/environment`
+   `sudo leafpad /etc/profile`
 
-   Add below entries:
+   Add below entries at the bottom of the file and save:
 
    `AWS_HOST="XXX.amazonaws.com"`
 
