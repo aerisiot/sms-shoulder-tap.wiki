@@ -27,7 +27,11 @@ Finally, install the SIM card into the modem after your SIM is successfully acti
 
 6. Save the certificate and private key, rest can be ignored as it is already available in the Client code downloaded earlier.
 
-7. Replace the certificate and private key in /home/pi/piDay/client with the ones downloaded in above step 6.
+7. i. Replace the certificate and private key in /home/pi/piDay/client with the ones downloaded in above step 6.
+
+   ii.Update the value of environment variable AWS_HOST (sudo gedit /etc/environment) with the Endpoint value    from the below screen on AWS:
+
+      [[images/awsEndpoint.png]]
 
 8. Click Test and then subscribe to sdk/test/java with Quality of Service as 1, see image below.
 [[images/awsMQTT.png]]
